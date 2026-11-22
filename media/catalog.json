@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-10",
+  "updated": "2026-11-22",
   "region": "FR",
   "subscribed": [
     "netflix",
@@ -4491,11 +4491,19 @@
       "category": "anime",
       "year": 2026,
       "genre": "Action, Adventure, Fantasy, Mystery, Supernatural",
-      "runtime": "13 eps · 25 min",
+      "runtime": "14 eps · 25 min",
       "filler_pct": null,
       "added": "2026-10-23",
-      "watchlist_added": [],
-      "watch_fr": [],
+      "watchlist_added": [
+        "crunchyroll"
+      ],
+      "watch_fr": [
+        {
+          "id": "crunchyroll",
+          "name": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/fr/series/G4PH0WJQZ/fatestrange-fake"
+        }
+      ],
       "full_links": [
         {
           "name": "Crunchyroll Amazon Channel",
@@ -4504,14 +4512,17 @@
       ],
       "facebook": {
         "share": "https://www.facebook.com/watch/?ref=saved&v=1362582135674614",
-        "page": "Barbie Cole"
+        "page": "Barbie Cole",
+        "extra": [
+          "https://www.facebook.com/reel/1812640526838439/"
+        ]
       },
       "facebook_clips": [
         "https://www.facebook.com/watch/?ref=saved&v=1362582135674614",
-        "https://www.facebook.com/watch/?ref=saved&v=932774542639227"
+        "https://www.facebook.com/watch/?ref=saved&v=932774542639227",
+        "https://www.facebook.com/reel/1812640526838439/"
       ],
-      "identified_from": "Fate Strange Fake",
-      "backlog": true,
+      "identified_from": "Légende du reel Facebook « اسم الانمي: Fate/Strange Fake » (titre explicite)",
       "anilist": {
         "score": 8.2,
         "url": "https://anilist.co/anime/166617"
@@ -4530,14 +4541,30 @@
         "2026",
         "action",
         "adventure",
+        "crunchyroll",
         "fantasy",
         "japonais",
         "mystery",
         "supernatural"
       ],
-      "platforms": {},
-      "ptags": [],
-      "vtags": []
+      "platforms": {
+        "crunchyroll": {
+          "fr": true,
+          "countries": [
+            "FR"
+          ],
+          "vpn_country": null,
+          "url": "https://www.crunchyroll.com/fr/series/G4PH0WJQZ/fatestrange-fake",
+          "watchlist": "ajouté"
+        }
+      },
+      "ptags": [
+        "crunchyroll"
+      ],
+      "vtags": [
+        "no_vpn"
+      ],
+      "watch_fr_notes": "France : Crunchyroll (1 saison, 14 épisodes, VOSTFR + VF), déjà dans la watchlist Crunchyroll. Netflix FR non vérifié ; Prime Video non confirmé."
     },
     {
       "id": "emprise-2002",
