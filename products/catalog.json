@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11",
+  "updated": "2026-12-08",
   "dedicated_for": [
     "safa",
     "eya",
@@ -17,6 +17,51 @@
     "bricolage"
   ],
   "items": [
+    {
+      "id": "momcozy-t31-thermometre-connecte-bebe-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Momcozy T31 — thermomètre bébé connecté (patch sous l’aisselle)",
+      "category": "enfants",
+      "dedicated_for": null,
+      "claimed": "Capteur Momcozy rangé dans un boîtier de charge vert, collé sous l’aisselle avec un patch adhésif. L’application Momcozy (écran « T31 6E ») suit la température en continu et trace une courbe, avec historique et ajout de symptômes.",
+      "facebook": "https://www.facebook.com/watch/?ref=saved&v=1017274064769592",
+      "review_verdict": "Produit de marque Momcozy, thermomètre connecté T31 (réf. TH003). Le site officiel affiche 4,8/5 (255 avis). Sur Amazon.it et Amazon.co.uk, la note est plus basse (3,9/5, 212 et 52 avis) : les retours saluent le suivi continu sans réveiller bébé, mais signalent une portée Bluetooth courte et une appli à garder ouverte pour le temps réel. Pas de dedicated-for dans l’enregistrement.",
+      "best_price": "57,99 € chez Wellbots.fr (en stock). Site officiel Momcozy France 59,99 € ; Allobébé 59,90 €. Amazon.co.uk affiche 53,09 € (devise affichée en EUR), note 3,9/5 (52). Aucune fiche Amazon.fr du T31 portable trouvée.",
+      "notes": "Reel FB de Daniela Arias : « Comenta Link y te llega a tu DM ». Le produit n’est pas nommé dans la légende ; identification par le logo Momcozy sur le boîtier et l’écran d’appli T31. Équivalent exact confirmé par le SKU TH003-GR70000B12101 / EAN 0840506412224 chez Wellbots.",
+      "providers": [
+        {
+          "slot": "france",
+          "name": "Wellbots.fr — Momcozy thermomètre connecté pour bébé (T31)",
+          "url": "https://wellbots.fr/products/momcozy-thermometre-bebe-connecte",
+          "price": "57,99 €",
+          "rating": "non relevé",
+          "reviews": "En stock ; SKU TH003-GR70000B12101, patchs 3M, suivi continu"
+        },
+        {
+          "slot": "france",
+          "name": "Momcozy France — Thermomètre intelligent pour bébé",
+          "url": "https://fr.momcozy.com/products/momcozy-smart-baby-thermometer-medical-grade-accuracy-real-time-app-monitoring",
+          "price": "59,99 €",
+          "rating": "4,8/5",
+          "reviews": "255 avis sur le site officiel"
+        },
+        {
+          "slot": "world",
+          "name": "Amazon.co.uk — Momcozy Wearable Digital Thermometer for Baby",
+          "url": "https://www.amazon.co.uk/dp/B0H1RNTT2J",
+          "price": "53,09 € (prix affiché en EUR)",
+          "rating": "3,9/5",
+          "reviews": "52 avis ; Amazon.fr : pas de fiche T31 portable trouvée"
+        }
+      ],
+      "tags": [
+        "enfants",
+        "bébé",
+        "thermomètre",
+        "Momcozy",
+        "connecté"
+      ]
+    },
     {
       "id": "daily-finds-friteuse-filtre-huile-2-en-1-2026-11-11",
       "date": "2026-11-11",

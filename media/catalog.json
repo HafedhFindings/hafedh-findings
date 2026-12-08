@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-08",
   "region": "FR",
   "subscribed": [
     "netflix",
@@ -112,20 +112,32 @@
       "facebook": {
         "share": "https://www.facebook.com/watch/?ref=saved&v=1426411346321997",
         "page": "Leopaul Vertus",
-        "extra": []
+        "extra": [
+          "https://www.facebook.com/watch/?ref=saved&v=2444164572785565"
+        ]
       },
       "poster": "/media/posters/spare-me-great-lord.jpg",
       "poster_source": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120220-sdm29OEAijm7.jpg",
-      "notes": "Clip FB = réaction/commentaire (#sparemegreatlord), pas l’épisode. Donghua chinois (roman Qidian). Pas de favori sur les 3 abonnements FR.",
+      "notes": "Clip FB = réaction/commentaire (#sparemegreatlord), pas l’épisode. Donghua chinois (roman Qidian). Pas de favori sur les 3 abonnements FR. Nouveau clip FB du 8 déc. 2026 (Hantz Clips, #sparemegreatlord) : réaction, pas l’épisode. Pas sur Netflix, Prime Video ni Crunchyroll en France. Liens officiels YouTube (S1 ép. 1 complet, S2 complète) ajoutés ; la saison 3 officielle sur YouTube est réservée aux membres.",
       "full_links": [
         {
-          "label": "WeTV",
           "url": "https://wetv.vip/",
-          "note": "plateforme officielle internationale"
+          "note": "plateforme officielle internationale",
+          "name": "WeTV"
         },
         {
-          "label": "donghuafan fiche",
-          "url": "https://www.donghuafan.com/donghua/spare-me-great-lord"
+          "url": "https://www.donghuafan.com/donghua/spare-me-great-lord",
+          "name": "donghuafan fiche"
+        },
+        {
+          "name": "YouTube officiel — Saison 1, épisode 1 (épisode complet, Tencent Video-ANIMATION)",
+          "url": "https://www.youtube.com/watch?v=FYalrYdtQLA",
+          "note": "Épisode complet (~24 min), public, vérifié le 8 déc. 2026"
+        },
+        {
+          "name": "YouTube officiel — Saison 2, épisodes 1 à 12 (version complète, Tencent Video-ANIMATION)",
+          "url": "https://www.youtube.com/watch?v=XClhZWg2-2M",
+          "note": "Compilation complète de la saison 2 (~4 h 23), publique, vérifiée le 8 déc. 2026"
         }
       ],
       "tags": [
@@ -164,7 +176,11 @@
       "ptags": [],
       "vtags": [
         "no_vpn"
-      ]
+      ],
+      "imdb": {
+        "score": 7.2,
+        "url": "https://www.imdb.com/title/tt16409202/"
+      }
     },
     {
       "id": "the-vermilion-mask-2026",
