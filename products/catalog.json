@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "dedicated_for": [
     "safa",
     "eya",
@@ -17,6 +17,44 @@
     "bricolage"
   ],
   "items": [
+    {
+      "id": "cybopal-one-ecran-4k-bras-robotique-2026-12-11",
+      "date": "2026-12-11",
+      "title": "CyboPal ONE — écran 4K 27\" sur bras robotique motorisé (terminal robotique de bureau)",
+      "category": "tech",
+      "dedicated_for": null,
+      "claimed": "« One desk. Endless ways to work » : écran 27 pouces 4K 160 Hz monté sur un bras robotique à 6 axes qui se repositionne selon votre posture (assis, debout, penché), avec commande vocale, gestes, agent IA Pauli et mini-PC intégré (RK3588, 8 Go, 128 Go). Se fixe au bureau avec un étau en C.",
+      "facebook": "https://www.facebook.com/watch/?ref=saved&v=3049252742108327",
+      "review_verdict": "Produit réel, de la marque CyboPal (Hong Kong), présenté au CES 2026 et couvert par TechRadar, The Gadgeteer, Homecrux et CNX Software. Aucun test indépendant ni avis d'acheteur : produit issu d'un financement participatif Kickstarter (22/09 au 21/11/2026), livraison estimée fin 2026 / début 2027. TechRadar le qualifie de « pari coûteux » reposant sur un logiciel non testé indépendamment. Pas de dedicated-for dans l'enregistrement.",
+      "best_price": "Aucune vente en magasin : ni Amazon.fr ni enseigne française. Seul canal légitime : le site officiel CyboPal, où un acompte remboursable de 30 $ réserve le tarif Super Early Bird (environ 1 499 à 1 599 $, soit environ 1 400 à 1 500 €). Prix de vente conseillé annoncé : 2 499 $.",
+      "notes": "Page CyboPal, Reel FB. Campagne Kickstarter terminée ; achat désormais via précommande sur le site officiel, expédition après les contributeurs Kickstarter. Livraison hors États-Unis : environ 50 $. Pas de fausse boutique retenue ; seuls les domaines officiels cybopal.com sont listés.",
+      "providers": [
+        {
+          "slot": "world",
+          "name": "CyboPal — site officiel (réservation avec acompte)",
+          "url": "https://cybopal.com/",
+          "price": "30 $ d'acompte remboursable ; tarif Super Early Bird environ 1 499–1 599 $ ; prix public prévu 2 499 $",
+          "rating": "non noté",
+          "reviews": "Aucun avis d'acheteur ; produit en précommande"
+        },
+        {
+          "slot": "world",
+          "name": "TechRadar — article sur le CyboPal ONE",
+          "url": "https://www.techradar.com/pro/this-usd1599-smart-monitor-robotic-arm-has-its-own-built-in-pc-and-its-27-inch-4k-display-will-follow-you-around-thanks-to-its-binocular-3d-sensor",
+          "price": "1 599 $ (Kickstarter)",
+          "rating": "non noté",
+          "reviews": "Presse : prometteur mais non testé indépendamment"
+        }
+      ],
+      "tags": [
+        "tech",
+        "bureau",
+        "écran",
+        "robotique",
+        "CyboPal",
+        "Kickstarter"
+      ]
+    },
     {
       "id": "momcozy-t31-thermometre-connecte-bebe-2026-12-08",
       "date": "2026-12-08",
