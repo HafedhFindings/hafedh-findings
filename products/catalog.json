@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "dedicated_for": [
     "safa",
     "eya",
@@ -965,6 +965,155 @@
         "Amazon.fr",
         "Artmania",
         "autre"
+      ]
+    },
+    {
+      "id": "flexsound-haut-parleur-support-2026-12-14",
+      "date": "2026-12-14",
+      "title": "FlexSound 5-en-1 — enceinte Bluetooth pliable + support téléphone RGB (pub Clever Find / primelumira.com)",
+      "category": "électronique",
+      "dedicated_for": null,
+      "claimed": "Enceinte à induction/Bluetooth 5.3 5 W, support téléphone orientable, lumière RGB, charge de secours ; « cadeau Halloween, fonctionne avec tout téléphone »",
+      "facebook": "https://www.facebook.com/watch/?ref=saved&v=4677097975902453",
+      "review_verdict": "Gadget réel mais générique (même modèle vendu sous marques anonymes). Boutique dropship primelumira.com (USD, prix barré −59 %) : inutile de l'acheter là. Son 5 W / 52 mm = correct pour un téléphone, pas de la hi-fi.",
+      "best_price": "Amazon.fr équivalent ~21,99 € (buwy 4-en-1, 4,4/5, 435 avis) vs 29,95 USD + port + délais sur primelumira",
+      "notes": "Reel Clever Find (186 K vues). Photos/prix de la boutique non vérifiables ; avis non indépendants. Préférer une offre Amazon.fr avec retours.",
+      "providers": [
+        {
+          "slot": "amazon",
+          "name": "Amazon.fr — buwy enceinte Bluetooth 4-en-1 avec support téléphone, RGB, pliable",
+          "url": "https://www.amazon.fr/dp/B0G7Y4XHJH",
+          "price": "21,99 €",
+          "rating": "4,4/5 (435)",
+          "reviews": "Avis : bon rapport qualité/prix, son un peu métallique, charge de secours limitée"
+        },
+        {
+          "slot": "france",
+          "name": "Amazon.fr — KDD 6-en-1 enceinte à induction + chargeur sans fil Qi",
+          "url": "https://www.amazon.fr/dp/B0HJ5WC3TR",
+          "price": "n/c",
+          "rating": "",
+          "reviews": "Bluetooth 5.4, induction, charge Qi 5–10 W, 4000 mAh ; marque peu connue (pas de revendeur FR de marque trouvé)"
+        },
+        {
+          "slot": "world",
+          "name": "primelumira.com — FlexSound (boutique d'origine, Denver US)",
+          "url": "https://www.primelumira.com/products/flexsound",
+          "price": "29,95 USD (barré 67,95)",
+          "rating": "aucun avis indépendant",
+          "reviews": "Dropship, livraison 6–18 j ouvrés, retours limités ; non recommandé"
+        }
+      ],
+      "tags": [
+        "électronique",
+        "Amazon.fr",
+        "primelumira",
+        "enceinte"
+      ]
+    },
+    {
+      "id": "pat-harris-moule-glacons-gobelet-2026-12-14",
+      "date": "2026-12-14",
+      "title": "Moule à glaçons cylindriques pour gobelet type Stanley (reel Pat Harris « Stanley nous a offert 3 millions »)",
+      "category": "cuisine",
+      "dedicated_for": null,
+      "claimed": "Bac en silicone à 3 tailles de cylindres creux qui font des glaçons-anneaux s'insérant dans un gobelet Stanley 20–40 oz ; la vidéo prétend que Stanley a offert 3 M$ pour le design",
+      "facebook": "https://www.facebook.com/watch/?ref=saved&v=1396657352532650",
+      "review_verdict": "Produit identifié visuellement (confiance moyenne) : moule silicone à glaçons creux pour tumbler. Banal, plein de clones sur Amazon.fr ; l'histoire des 3 M$ est du storytelling non vérifiable. Aucun lien d'achat dans la vidéo.",
+      "best_price": "Clones Amazon.fr (Lyoveu, Tcamp, VGEBY…) — prix non relevé (pas d'accès aux fiches en direct) ; typiquement quelques € à ~15 €",
+      "notes": "Reel 422 K vues, aucune légende ni boutique. « Vidéo de Pat Harris ». Utile seulement si tu as un gobelet type Stanley.",
+      "providers": [
+        {
+          "slot": "amazon",
+          "name": "Amazon.fr — Lyoveu moule à glaçons silicone cylindre creux pour tasse Stanley (avec couvercle)",
+          "url": "https://www.amazon.fr/dp/B0D263LDSV",
+          "price": "n/c",
+          "rating": "n/c",
+          "reviews": "Plusieurs clones équivalents (Tcamp B0D763C1D5, VGEBY B0G5J4QBZK, pack de 4 B0DRP5B2YM)"
+        },
+        {
+          "slot": "france",
+          "name": "Aucun revendeur FR spécialisé trouvé",
+          "url": "",
+          "price": "",
+          "rating": "",
+          "reviews": "Vérifier Amazon.fr/Cdiscount"
+        },
+        {
+          "slot": "world",
+          "name": "Amazon.com — « Stanley ice cube tray » silicone 3 pièces (~17 $ en 2024)",
+          "url": "https://www.sheknows.com/living/articles/2992027/stanley-tumbler-ice-cube-tray/",
+          "price": "~17 USD",
+          "rating": "",
+          "reviews": "Article de presse sur le même type de produit ; pas de prix actuel vérifié"
+        }
+      ],
+      "tags": [
+        "cuisine",
+        "Amazon.fr",
+        "Stanley",
+        "glaçons"
+      ]
+    },
+    {
+      "id": "tag-someone-wear-this-2026-12-14",
+      "date": "2026-12-14",
+      "title": "« Tag someone who'd wear this » — vidéo non identifiée",
+      "category": "mode",
+      "dedicated_for": null,
+      "claimed": "Légende présumée « Tag someone who'd wear this » (vêtement/accessoire) ; page Facebook non lisible sans connexion",
+      "facebook": "https://www.facebook.com/watch/?ref=saved&v=2648206982278311",
+      "review_verdict": "Non identifié : la page n'expose ni titre, ni vignette, ni lien boutique sans navigateur connecté. Aucun achat à recommander.",
+      "best_price": "Non déterminé",
+      "notes": "À revoir avec un navigateur Facebook connecté (aucune donnée publique récupérable).",
+      "providers": [],
+      "tags": [
+        "non identifié",
+        "mode"
+      ]
+    },
+    {
+      "id": "my-dream-keeper-2026-12-14",
+      "date": "2026-12-14",
+      "title": "My Dream Keeper — peluche apaisante avec « main » tapotante pour endormir bébé (yourdreamkeeper.com)",
+      "category": "enfants",
+      "dedicated_for": null,
+      "claimed": "Peluche + doigt tapoteur motorisé qui imite les tapotements des bras ; « transférer bébé sans le réveiller », « 4,9/5 par 20 000+ parents », +90 % de bébés plus calmes",
+      "facebook": "https://www.facebook.com/watch/?ref=saved&v=2587588111655753",
+      "review_verdict": "À éviter : boutique dropship (livraison 6–18 j ouvrés voire 60 j, retours très restrictifs, « stock limité » factice, statistiques « enquêtes » invérifiables), et un signalement CPSC (15/01/2026) pour « produit de sommeil bébé dangereux » visant la marque. Peluche dans le lit = déconseillée avant 6 mois (risque de mort subite).",
+      "best_price": "Alternative saine : peluches sonores/vibrantes de marques établies sur Amazon.fr (myHummy, Ingenuity) — jamais dans le lit d'un bébé < 6 mois sans surveillance",
+      "notes": "Reel 1,6 M réactions/32 K partages (viral). Prix boutique 54,95 USD (48,95 sur une autre page). Foyer avec enfants : ne pas acheter via ce site.",
+      "providers": [
+        {
+          "slot": "amazon",
+          "name": "Amazon.fr — myHummy lapin 5-en-1 (sons apaisants, battement de cœur, lumière)",
+          "url": "https://www.amazon.fr/MyHummy-myHummy-5in1/dp/B0CMQQVRSP",
+          "price": "n/c",
+          "rating": "n/c",
+          "reviews": "Marque établie ; produit différent (pas de tapotement), usage supervisé"
+        },
+        {
+          "slot": "france",
+          "name": "Amazon.fr — Ingenuity Heart to Hugs Sylvi, peluche apaisante vibrations/mélodies",
+          "url": "https://www.amazon.fr/dp/B0B29G4Q85",
+          "price": "n/c",
+          "rating": "n/c",
+          "reviews": "Marque Kids2 ; vibrations douces, 0 M+"
+        },
+        {
+          "slot": "world",
+          "name": "yourdreamkeeper.com — My Dream Keeper (boutique d'origine)",
+          "url": "https://yourdreamkeeper.com/products/dreamkeeper",
+          "price": "54,95 USD",
+          "rating": "aucun avis indépendant",
+          "reviews": "Dropship, retours restrictifs, signalement CPSC : déconseillé"
+        }
+      ],
+      "tags": [
+        "enfants",
+        "bébé",
+        "dropship",
+        "à éviter"
       ]
     }
   ]

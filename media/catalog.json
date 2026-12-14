@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "region": "FR",
   "subscribed": [
     "netflix",
@@ -8141,6 +8141,70 @@
           ],
           "vpn_country": null,
           "url": "https://www.crunchyroll.com/fr/series/GMEHME7Z1/the-new-gate",
+          "watchlist": "à ajouter"
+        }
+      },
+      "ptags": [
+        "crunchyroll"
+      ],
+      "vtags": [
+        "no_vpn"
+      ]
+    },
+    {
+      "id": "hinamatsuri-2018",
+      "title": "HINAMATSURI",
+      "category": "anime",
+      "year": 2018,
+      "genre": "Comédie, Science-Fiction, Tranche de vie, Surnaturel",
+      "runtime": "12 eps · 24 min",
+      "filler_pct": null,
+      "added": "2026-12-14",
+      "watchlist_added": [],
+      "watch_fr": [
+        {
+          "id": "crunchyroll",
+          "name": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/fr/series/GR79PWJ16/hinamatsuri"
+        }
+      ],
+      "watch_fr_notes": "France : Crunchyroll (VOSTFR, audio japonais/anglais) ; aussi via la chaîne Crunchyroll sur Prime Video (abonnement Crunchyroll requis) selon JustWatch FR. Netflix FR : annoncé par un seul site tiers, non confirmé par JustWatch → à vérifier. Crunchylist à ajouter (non fait : pas de navigateur).",
+      "full_links": [],
+      "facebook": {
+        "share": "https://www.facebook.com/watch/?ref=saved&v=1483787759071871",
+        "page": "Crunchyroll"
+      },
+      "facebook_clips": [
+        "https://www.facebook.com/watch/?ref=saved&v=1483787759071871"
+      ],
+      "identified_from": "Clip Crunchyroll « It's simple: Destroy the metal man, then go to Japan (via HINAMATSURI) » (identification par le titre de la légende, confiance haute)",
+      "anilist": {
+        "score": 8.0,
+        "url": "https://anilist.co/anime/100077"
+      },
+      "mal": {
+        "score": null,
+        "url": "https://myanimelist.net/anime/36296"
+      },
+      "poster": "/media/posters/hinamatsuri-2018.jpg",
+      "poster_source": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx100077-FgGYIt8gGyrn.jpg",
+      "tags": [
+        "2018",
+        "comédie",
+        "science-fiction",
+        "crunchyroll"
+      ],
+      "platforms": {
+        "crunchyroll": {
+          "fr": true,
+          "countries": [
+            "FR",
+            "US",
+            "GB",
+            "CA"
+          ],
+          "vpn_country": null,
+          "url": "https://www.crunchyroll.com/fr/series/GR79PWJ16/hinamatsuri",
           "watchlist": "à ajouter"
         }
       },
