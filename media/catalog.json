@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "region": "FR",
   "subscribed": [
     "netflix",
@@ -8214,6 +8214,66 @@
       "vtags": [
         "no_vpn"
       ]
+    },
+    {
+      "id": "tombe-du-ciel-2026",
+      "title": "Tombé du ciel",
+      "category": "movie",
+      "year": 2026,
+      "genre": "Comédie",
+      "runtime": "1 h 32 (92 min)",
+      "filler_pct": null,
+      "added": "2026-12-15",
+      "watchlist_added": [],
+      "watch_fr": [],
+      "full_links": [
+        {
+          "name": "Rakuten TV (location)",
+          "url": "https://www.rakuten.tv/fr/movies/tombe-du-ciel"
+        },
+        {
+          "name": "Sooner (location)",
+          "url": "https://sooner.fr/films/tombe-du-ciel-1"
+        },
+        {
+          "name": "ARTE VOD (location)",
+          "url": "https://vod.arte.tv/detail/tombe-du-ciel"
+        },
+        {
+          "name": "Pathé Home (location)",
+          "url": "https://www.pathehome.com/fr/fr/film/phf-9K8N1XO1BL/tombe-du-ciel"
+        },
+        {
+          "name": "Apple TV (location)",
+          "url": "https://tv.apple.com/fr/movie/tombe-du-ciel/umc.cmc.5mihdo7mdl1y8dy04fw2s0036"
+        },
+        {
+          "name": "Comparateur JustWatch FR",
+          "url": "https://www.justwatch.com/fr/film/tombe-du-ciel-2026"
+        }
+      ],
+      "watch_fr_notes": "France : absent de Netflix, Prime Video (abonnement) et Crunchyroll d'après JustWatch FR (vérifié le 14/12/2026). Disponible légalement en location/achat (VOD) dès ~4,99 € (Amazon Video, Apple TV, Rakuten TV, Canal VOD, Sooner, Pathé Home, ARTE VOD) ; aucune offre gratuite. Pas ajouté aux watchlists.",
+      "facebook": {
+        "share": "https://www.facebook.com/watch/?ref=saved&v=1205316702058275",
+        "page": "Crossthememory"
+      },
+      "facebook_clips": [
+        "https://www.facebook.com/watch/?ref=saved&v=1205316702058275"
+      ],
+      "identified_from": "Reel Crossthememory « Un devoir surprise qui ne va pas réjouir tout le monde » → Tombé du ciel (comédie de Mohamed Hamidi avec Ilyes Djadel, 2026), titre cité dans les commentaires (confiance moyenne-haute)",
+      "imdb": {
+        "score": 4.6,
+        "url": "https://www.imdb.com/title/tt39368153/",
+        "note": "~293 votes"
+      },
+      "director": "Mohamed Hamidi",
+      "tags": [
+        "2026",
+        "comédie",
+        "français"
+      ],
+      "platforms": {},
+      "notes": "Comédie française : Ilyès, recalé deux fois au bac à Roubaix, est accusé d'un incendie et envoyé dans un pensionnat catholique de Bourgogne. Avec Ilyes Djadel, Josiane Balasko, Fred Testot, Antoine Duléry, Jamel Debbouze. Au cinéma et en VOD."
     }
   ]
 }
