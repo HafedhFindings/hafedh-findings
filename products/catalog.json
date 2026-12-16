@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "dedicated_for": [
     "safa",
     "eya",
@@ -17,6 +17,100 @@
     "bricolage"
   ],
   "items": [
+    {
+      "id": "drexo-chaise-transfert-patient-2026-12-16",
+      "date": "2026-12-16",
+      "title": "Drexo — chaise de transfert patient 5 en 1 à siège divisé 180°, réglable en hauteur, 4 roulettes (reel Lifesbook_ceo)",
+      "category": "autre",
+      "dedicated_for": null,
+      "claimed": "« This might be better than a wheelchair » : chaise de transfert à roulettes dont l'assise s'ouvre à 180° pour installer la personne sans la soulever ; sert de fauteuil roulant, chaise de douche, chaise percée, aide au transfert et chaise percée de chevet. Réglage en hauteur (hydraulique), 4 roulettes avec freins, charge annoncée 450 lb dans le titre (440 lb dans la description et la notice). La vidéo montre le transfert d'un homme âgé vers les toilettes.",
+      "facebook": "https://www.facebook.com/watch/?ref=saved&v=1524299352846518",
+      "review_verdict": "Produit réel de la marque Drexo, mais introuvable à l'achat en France : la fiche Amazon.fr B0FS1WX939 existe, mais elle est « actuellement indisponible » et sans offre ; Amazon.de, .it, .es et .co.uk l'affichent aussi indisponible, et Amazon.com indique qu'il ne peut pas être expédié à l'adresse sélectionnée, sans prix. Avis médiocres et partagés : 3,5/5 sur 17 évaluations (Amazon.fr/.co.uk/.it), dont 50 % à 5★ et 26 % à 1★. Les avis négatifs disent que la chaise est bancale, que le verrouillage et le piston sont pénibles, que la base est trop épaisse pour faire glisser la personne, que la fixation du seau gêne les jambes, que le dégagement sous le canapé est insuffisant, et signalent un article reçu endommagé, un SAV muet et des retours facturés près de 200 $. Signaux d'alerte : reel affilié (#amazonassociate, « CommissionsEarned »), caractéristiques contradictoires (450 vs 440 lb, « Non-Fold » dans le titre alors que la description dit pliable), promesse « mieux qu'un fauteuil roulant ». Le fabricant précise que l'appareil exige un aidant et ne convient pas aux personnes totalement paralysées.",
+      "best_price": "Drexo : aucun prix disponible (indisponible sur Amazon.fr et les Amazon européens). Équivalents disponibles — le moins cher est Amazon.fr KumuJ, chaise de transfert hydraulique à siège divisé 180° : 279,99 €, en stock, mais 0 avis et vendeur tiers HARBERY (pas une enseigne médicale). Option la plus fiable : GIMA, chaise hydraulique de transfert 3 assises (marque médicale italienne) chez Medicimat.fr, 450,00 € TTC, livrée sous 5 jours, charge 125 kg. Demander l'avis d'un ergothérapeute ou du matériel médical avant l'achat.",
+      "notes": "Reel Lifesbook_ceo (153 K mentions J'aime), bouton Amazon « Acheter maintenant » vers amazon.com/dp/B0FS1WX939 (tag affilié antoinecunnin-20). Équivalents Amazon.fr du même type : Wizoowip 312,97 € (0 avis), Generic B0FFRZTMJB 666,65 € (0 avis), Generic B0H74KCRZT 1 069,33 € (0 avis). Autres revendeurs : materielkinesitherapie.fr 569 € (société espagnole de Pontevedra, 100 kg max, 0 avis) ; confortsante.com 835,90 € (moins de 90 kg) ; Medicalistore.it (GIMA) 529,13 €. Les clones Amazon.fr sont vendus par des vendeurs tiers sans avis : prudence. Pas de dedicated-for dans l'enregistrement.",
+      "providers": [
+        {
+          "slot": "amazon",
+          "name": "Amazon.fr — Drexo chaise de transfert 5 en 1, siège divisé 180°, taille XXL (B0FS1WX939)",
+          "url": "https://www.amazon.fr/dp/B0FS1WX939",
+          "price": "n/c (actuellement indisponible, aucune offre)",
+          "rating": "3,5/5",
+          "reviews": "17 évaluations globales ; 0 commentaire de France ; avis négatifs : bancale, verrouillage et piston pénibles, retours coûteux"
+        },
+        {
+          "slot": "amazon",
+          "name": "Amazon.fr — KumuJ chaise de transfert hydraulique, siège divisé 180°, plateau, pot (équivalent, orange)",
+          "url": "https://www.amazon.fr/dp/B0F4X73294",
+          "price": "279,99 €",
+          "rating": "aucun avis",
+          "reviews": "0 commentaire client ; en stock ; vendeur HARBERY ; charge 150 kg, levée 41–65 cm"
+        },
+        {
+          "slot": "france",
+          "name": "Medicimat.fr — GIMA chaise hydraulique de transfert du patient 3 assises (toilette, douche, coussin)",
+          "url": "https://medicimat.fr/chaise-hydraulique-de-transfert-du-patient-3-assises-p-4007212",
+          "price": "450,00 € TTC (375,00 € HT)",
+          "rating": "5/5",
+          "reviews": "1 avis (métadonnées de la fiche) ; en stock, livré sous 5 jours ; ouverture 180°, levée hydraulique jusqu'à 15 cm, 125 kg"
+        }
+      ],
+      "tags": [
+        "autre",
+        "maintien à domicile",
+        "aide au transfert",
+        "lève-personne",
+        "chaise percée",
+        "Drexo",
+        "GIMA",
+        "Amazon.fr"
+      ]
+    },
+    {
+      "id": "littlecove-support-douche-bebe-assis-debout-ours-2026-12-16",
+      "date": "2026-12-16",
+      "title": "Support de douche bébé assis/debout « ours » à anneau rembourré, colonne réglable et siège amovible (reel LittleCove Babby)",
+      "category": "enfants",
+      "dedicated_for": null,
+      "claimed": "« Where was this when you became a mom? » : support de douche sur pied où le bébé se tient debout à l'intérieur d'un anneau rembourré en forme d'ours, sur une colonne réglable en hauteur avec levier, posée sur une base arrondie antidérapante ; un siège latéral amovible permet aussi la position assise. Le parent garde les mains libres pour la douchette.",
+      "facebook": "https://www.facebook.com/watch/?ref=saved&v=2264896177397772",
+      "review_verdict": "Marque et modèle exacts non identifiés : aucun logo lisible, l'étiquette de la colonne est illisible, et la légende ne donne ni lien ni prix. Identification visuelle (confiance moyenne) : support « ours » assis/debout avec siège latéral, vendu sur Amazon.fr sous plusieurs marques génériques (Zlqemik, Nocsitey, Generic) avec les mêmes photos. Détails concordants : levier gris sur la colonne, siège latéral, base. Un autre modèle proche, le « Cloud Ring » à anneau nuage, est vendu par des boutiques de type dropship (Zavonix, Mylvera…), non recommandées. Aucun avis d'acheteur sur les fiches Amazon.fr du modèle ours (0 commentaire). L'équivalent goldmiky (design canard) a 4,6/5 sur 12 évaluations, avec un avis qui juge la partie basse pliable un peu mobile. Toujours sous la surveillance d'un adulte.",
+      "best_price": "Modèle ours le moins cher repéré : Amazon.fr Nocsitey « Support de Douche pour Siège Détachable » 66,17 € (coloris kaki, en stock, 0 avis). Version grise, la plus proche de la vidéo : Amazon.fr Zlqemik 76,49 € (en stock, 0 avis). Équivalent avec des avis : Amazon.fr goldmiky 69,99 €, 4,6/5 (12), expédié par Amazon, mais design différent. Aucune marque de puériculture établie trouvée pour ce type de support.",
+      "notes": "Reel LittleCove Babby (4,9 K mentions J'aime), sans lien boutique. Le même modèle ours apparaît aussi en générique B0H93GLHHT (78,39 €, 0 avis). Cdiscount : une fiche « Support de Douche Bébé Debout » existe mais elle est indisponible. Boutiques dropship vues (non recommandées) : Zavonix « Cloud Ring » 123,95 € (prix barré 246,95 €, note boutique 4,8/5 sur 14 325 avis), Beaudoudou 67,99 €, Wouly 85,90 €. Pas de dedicated-for dans l'enregistrement.",
+      "providers": [
+        {
+          "slot": "amazon",
+          "name": "Amazon.fr — Nocsitey support de douche à siège détachable, modèle ours (même modèle, kaki)",
+          "url": "https://www.amazon.fr/dp/B0H53SD822",
+          "price": "66,17 €",
+          "rating": "aucun avis",
+          "reviews": "0 commentaire client ; en stock ; vendeur nackus"
+        },
+        {
+          "slot": "amazon",
+          "name": "Amazon.fr — Zlqemik support de douche à siège détachable, modèle ours (gris, le plus proche de la vidéo)",
+          "url": "https://www.amazon.fr/dp/B0H563944J",
+          "price": "76,49 €",
+          "rating": "aucun avis",
+          "reviews": "0 commentaire client ; en stock ; vendeur guojuN ; ABS, environ 8–36 mois"
+        },
+        {
+          "slot": "amazon",
+          "name": "Amazon.fr — goldmiky support de douche bébé debout, 9 niveaux de hauteur (équivalent, design canard)",
+          "url": "https://www.amazon.fr/dp/B0GLZ26NNZ",
+          "price": "69,99 €",
+          "rating": "4,6/5",
+          "reviews": "12 évaluations ; expédié par Amazon ; avis globalement positifs, un avis signale une partie basse pliable un peu mobile"
+        }
+      ],
+      "tags": [
+        "enfants",
+        "bébé",
+        "bain",
+        "douche",
+        "support debout",
+        "Amazon.fr"
+      ]
+    },
     {
       "id": "cybopal-one-ecran-4k-bras-robotique-2026-12-11",
       "date": "2026-12-11",
